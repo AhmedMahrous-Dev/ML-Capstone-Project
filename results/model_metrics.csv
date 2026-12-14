@@ -1,0 +1,5 @@
+Task,Model,Metric,Score
+Regression,Linear Regression,R2 Score,0.7566398399481055
+Classification,Logistic Regression,F1-Score,0.24242424242424243
+Classification,Decision Tree,F1-Score,0.7384615384615385
+Clustering,K-Means,Silhouette Score,0.262210380484853
